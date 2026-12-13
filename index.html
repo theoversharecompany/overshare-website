@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Overshare Company | Real Creator Amplification in India</title>
+<meta name="claude:search" content="Version 2 of a one-page website for The Overshare Company, a network of real Indian creators who engage with brand launches, ads and founder posts in the first hour. Clean white layout with bold sans-serif headings, a live phone preview, proof sections for stats, a pilot case study, creators, founders and pricing, plus an FAQ. Similar to a professional agency or startup landing page.">
+<meta name="description" content="India's network of real creators with 1K to 100K followers who amplify your launches, ads and posts in the first hour. Real people, always disclosed.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0E0E0E;--mute:#555;--line:#E6E4DF;--soft:#F5F4F0;--acc:#2445E6;--accd:#1A34B8;--hi:#FFE27A;--pop:#FF5A36}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Schibsted Grotesk',Inter,sans-serif;font-weight:600;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08}
+p{margin:0}a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:500;font-size:15px;text-decoration:none;transition:background .15s,border-color .15s}
+.b1{background:var(--ink);color:#fff}.b1:hover{background:#333}
+.b2{border:1px solid #CFCCC4;color:var(--ink)}.b2:hover{border-color:var(--ink)}
+.todo{display:inline-block;font:500 11px Inter,sans-serif;color:#7A5B00;background:#FFF4CC;border:1px dashed #D9B54A;border-radius:4px;padding:2px 6px;vertical-align:middle;letter-spacing:0}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.links a,.navr .txt,footer nav a{position:relative;text-decoration:none;transition:color .15s}
+.links a::after,.navr .txt::after{content:'';position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--pop);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+.links a:hover,.navr .txt:hover{color:var(--ink)}.links a:hover::after,.navr .txt:hover::after{transform:scaleX(1)}
+footer nav a:hover{color:var(--pop)}
+.btn{transition:background .15s,border-color .15s,transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:none}
+.b1:hover{background:#2A2A2A;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.b2:hover{border-color:var(--ink);background:var(--soft)}
+.card,.plan{transition:border-color .2s,transform .2s}.card:hover,.plan:hover{border-color:#BDB9AF;transform:translateY(-2px)}
+summary:hover{color:var(--pop)}
+.burger{transition:border-color .15s}.burger:hover{border-color:var(--ink)}
+.mnav a:not(.btn):hover{color:var(--pop)}
+a[aria-label*="back to top"]{transition:opacity .15s}a[aria-label*="back to top"]:hover{opacity:.75}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+@keyframes pop2{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.cm{opacity:0;animation:pop2 .6s ease-out forwards}.c1{animation-delay:.9s}.c2{animation-delay:2.1s}.c3{animation-delay:3.3s}.c4{animation-delay:4.5s}
+@keyframes rn{from{transform:translateY(0)}to{transform:translateY(270px)}}.rn{animation:rn 1.1s linear infinite}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.1)}}.tw{animation:tw 1.6s ease-in-out infinite}.t2{animation-delay:.5s}.t3{animation-delay:1s}
+@keyframes gr{from{transform:scaleY(0)}to{transform:scaleY(1)}}.gr{transform-origin:bottom;animation:gr 1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes train{from{transform:translateX(-200px)}to{transform:translateX(300px)}}.train{animation:train 9s linear infinite}
+@keyframes flash{0%,88%,92%,100%{opacity:0}89%,91%{opacity:.35}}.flash{opacity:0;animation:flash 6s linear infinite}
+@keyframes fillup{from{transform:scaleY(.15)}to{transform:scaleY(1)}}.fillup{animation:fillup 8.5s ease-out infinite}
+@keyframes pour{to{stroke-dashoffset:-30}}.pour{animation:pour .5s linear infinite}
+@keyframes bob{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-8px) rotate(3deg)}}.bob{animation:bob 2.4s ease-in-out infinite alternate}
+@keyframes bar{from{width:0}to{width:100%}}.bar{animation:bar 10s linear infinite}
+@keyframes rise{0%{transform:translate(0,0) scale(.5);opacity:0}15%{opacity:1}100%{transform:translate(-14px,-150px) scale(1.15);opacity:0}}.ht{opacity:0;animation:rise 2.8s ease-out infinite}.h2{animation-delay:.6s}.h3{animation-delay:1.2s}.h4{animation-delay:1.8s}.h5{animation-delay:2.3s}
+.ht{display:none}
+.cmt{opacity:0;transform:translateY(10px);transition:opacity .5s ease-out,transform .5s ease-out}.cmt.on{opacity:1;transform:none}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#111;color:#fff;font-size:14px;padding:12px 18px;border-radius:6px;z-index:50;opacity:0;transition:opacity .2s;pointer-events:none}#toast.on{opacity:1}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.links{display:flex;gap:28px;font-size:14px}.links a{text-decoration:none;color:#333}.links a:hover{color:var(--ink)}
+.navr{display:flex;align-items:center;gap:18px}.navr .txt{font-size:14px;text-decoration:none;color:#333}
+.burger{display:none;width:44px;height:44px;border:1px solid #CFCCC4;background:#fff;border-radius:6px;cursor:pointer;align-items:center;justify-content:center}
+.mnav{border-top:1px solid var(--line);padding:8px 24px 24px;display:flex;flex-direction:column;min-height:calc(100vh - 69px);background:#fff}
+.menu-open .ib{display:none}.ix{display:none}.menu-open .ix{display:block}
+.mnav a{padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:17px}
+@media (max-width:899px){.links,.navr .txt,.navr .b1{display:none}.burger{display:flex}}
+</style>
+<header>
+<div class="wrap nav">
+<a href="#top" aria-label="The Overshare Company, back to top" style="text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:1px">
+<span style="font-size:8px;letter-spacing:.3em">THE</span>
+<span style="font:400 24px/1 'Instrument Serif',Georgia,serif;border-top:1.5px solid #111;border-bottom:1.5px solid #111;padding:1px 8px">Overshare<span style="color:#FF5A36">.</span></span>
+<span style="font-size:8px;letter-spacing:.3em">COMPANY</span>
+</a>
+<nav class="links" aria-label="Main"><a href="#how-it-works">How it works</a><a href="#work">Example</a><a href="#brands">For brands</a><a href="#creators">For creators</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<div class="navr">
+<a class="txt" href="#" data-form="creator">Join as a creator</a>
+<a class="btn b1" href="#" data-form="brand" style="min-height:42px;font-size:14px">Amplify my campaign</a>
+<button class="burger" type="button" aria-label="Open menu" aria-expanded="false" data-act="toggle"><svg class="ib" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#111" stroke-width="1.6"><line x1="3" y1="7" x2="17" y2="7"/><line x1="3" y1="13" x2="17" y2="13"/></svg><svg class="ix" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#111" stroke-width="1.6"><line x1="4" y1="4" x2="16" y2="16"/><line x1="16" y1="4" x2="4" y2="16"/></svg></button>
+</div>
+</div>
+<nav class="mnav menu-w" aria-label="Mobile" hidden>
+<a href="#how-it-works" data-act="close">How it works</a><a href="#work" data-act="close">Example</a><a href="#brands" data-act="close">For brands</a><a href="#creators" data-act="close">For creators</a><a href="#pricing" data-act="close">Pricing</a><a href="#faq" data-act="close">FAQ</a>
+<a class="btn b1" href="#" data-form="brand" style="margin-top:auto">Amplify my campaign</a>
+<a class="btn b2" href="#" data-form="creator" style="margin-top:10px">Join as a creator</a>
+</nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center;padding:72px 24px 64px}
+.hero h1{font-size:clamp(40px,5.6vw,68px);line-height:1.02;margin-bottom:22px}
+.hero .sub{font-size:18px;color:#333;max-width:560px;margin-bottom:30px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:28px;font-size:14px;color:#333}
+.ticks span{display:inline-flex;align-items:center;gap:8px}
+@media (max-width:899px){.hero{grid-template-columns:minmax(0,1fr);padding:44px 24px}}
+</style>
+<section id="top" class="wrap hero">
+<div>
+<h1>Good content deserves to be overshared<span style="color:var(--pop)">.</span></h1>
+<p class="sub">The Overshare Company is the first network of real creators with 1K to 100K followers who like, comment on and share the launches, ads and posts, in the first few hours, when it counts most.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn b1" href="#" data-form="brand">Amplify my campaign</a>
+<a class="btn b2" href="#creators">Join as a creator</a>
+</div>
+<div class="ticks">
+<span><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#FF5A36" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>Real people</span>
+<span><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#FF5A36" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>Real opinions</span>
+<span><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#FF5A36" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>Always disclosed</span>
+</div>
+</div>
+<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:12px">
+<p style="margin:0;font-size:13px;color:#555"><span>Live preview · <span data-b="sceneName"></span></span></p>
+<div role="img" aria-label="Phone cycling through four example campaigns, each filling up with real creator comments in the first hour" style="width:300px;max-width:100%;background:#111;border-radius:40px;padding:10px;box-sizing:border-box">
+<div style="background:#fff;border-radius:31px;overflow:hidden;height:580px;display:flex;flex-direction:column">
+<div style="display:flex;justify-content:center;padding:8px 0 4px;flex:none"><span style="width:84px;height:22px;border-radius:12px;background:#111"></span></div>
+<div style="flex:1;min-height:0">
+<div data-scene="0" data-phase="story" style="height:100%">
+<div style="position:relative;height:100%;background:#7A4A33;overflow:hidden;color:#fff">
+<img src="story-coffee.jpg" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center">
+<span aria-hidden="true" style="position:absolute;left:0;right:0;top:0;height:70px;background:rgba(0,0,0,.28)"></span>
+<span aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:70px;background:rgba(0,0,0,.3)"></span>
+<div style="position:absolute;top:6px;left:10px;right:10px;display:flex;gap:4px;z-index:2">
+<span style="flex:1;height:2.5px;background:#fff;border-radius:2px"></span>
+<span style="flex:1;height:2.5px;background:rgba(255,255,255,.35);border-radius:2px;overflow:hidden"><span style="display:block;height:2.5px;width:0%" data-w="story;background:#fff;transition:width .2s linear"></span></span>
+<span style="flex:1;height:2.5px;background:rgba(255,255,255,.35);border-radius:2px"></span>
+</div>
+<div style="position:absolute;top:16px;left:12px;right:12px;display:flex;align-items:center;gap:8px;z-index:2">
+<span style="width:28px;height:28px;border-radius:50%;background:#FFE27A;border:2px solid #fff;box-sizing:border-box"></span>
+<span style="font-size:12px;font-weight:600">ananya.fit</span><span style="font-size:11px;opacity:.75">2m</span>
+<svg style="margin-left:auto" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6"><line x1="5" y1="5" x2="15" y2="15"/><line x1="15" y1="5" x2="5" y2="15"/></svg>
+</div>
+<p class="serif" style="position:absolute;top:62px;left:0;right:0;margin:0;text-align:center;z-index:2"><span style="display:inline-block;background:#fff;color:#111;font-style:italic;font-size:24px;line-height:1.15;padding:6px 14px;border-radius:8px;transform:rotate(-3deg)">Found my new 7am ritual.</span></p>
+<div style="position:absolute;top:122px;left:50%;width:186px;margin-left:-93px;background:#fff;color:#111;border-radius:10px;overflow:hidden;transform:rotate(3deg);z-index:1">
+<div style="display:flex;align-items:center;gap:6px;padding:7px 9px"><span style="width:18px;height:18px;border-radius:50%;background:#5B2E1A;color:#fff;font-size:7px;display:flex;align-items:center;justify-content:center">KK</span><span style="font-size:10px;font-weight:600">kaapikulture</span></div>
+<svg aria-hidden="true" viewBox="0 0 186 150" style="display:block;width:186px;height:150px">
+<rect width="186" height="150" fill="#F6D3C2"/><circle cx="40" cy="50" r="46" fill="#F0B9A2"/><rect y="118" width="186" height="32" fill="#E3A98E"/>
+<g transform="translate(116 10) rotate(36)"><rect width="28" height="46" rx="4" fill="#5B2E1A"/><rect y="28" width="28" height="6" fill="#FFE27A"/></g>
+<line x1="112" y1="40" x2="94" y2="100" stroke="#3B1A0C" stroke-width="4" stroke-linecap="round"/>
+<path d="M72 64 L114 64 L110 122 L76 122 Z" fill="#5A2A14"/><path d="M72 64 L114 64 L110 122 L76 122 Z" fill="none" stroke="#fff" stroke-width="1.5"/>
+<rect x="80" y="76" width="11" height="10" rx="2" fill="#fff" opacity=".5"/><rect x="95" y="88" width="10" height="9" rx="2" fill="#fff" opacity=".45"/>
+</svg>
+<p style="margin:0;padding:7px 9px;font-size:9px;line-height:1.35"><span style="font-weight:600">kaapikulture</span> Our first cold brew drops today.</p>
+</div>
+<span style="position:absolute;top:356px;right:34px;background:#fff;color:#7A4A33;font-size:12px;font-weight:600;padding:5px 10px;border-radius:6px;transform:rotate(-4deg);z-index:2">@kaapikulture</span>
+<div style="position:absolute;left:12px;right:12px;bottom:14px;display:flex;align-items:center;gap:12px;z-index:2">
+<span style="flex:1;border:1px solid rgba(255,255,255,.7);border-radius:99px;padding:9px 14px;font-size:12px;opacity:.9">Send message</span>
+<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"><path d="M21 4L3 11l7 3 3 7z"/></svg>
+</div>
+</div>
+</div>
+
+<div data-scene="1" hidden style="height:100%">
+<div style="display:flex;flex-direction:column;height:100%">
+<div style="display:flex;align-items:center;gap:8px;padding:8px 14px">
+<span style="width:30px;height:30px;border-radius:50%;background:#0E1116;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;flex:none">MF</span>
+<div style="flex:1;line-height:1.2;min-width:0"><p style="margin:0;font-size:12px;font-weight:600">mittifilms</p><p style="margin:0;font-size:10px;color:#5E5E5E">Trailer premiere</p></div>
+<span style="font-size:10px;background:#FFE27A;padding:3px 7px;border-radius:3px;white-space:nowrap">First hour · 00:<span data-b="mins"></span></span>
+</div>
+<div style="height:220px;background:#0E1116;position:relative;overflow:hidden;color:#fff"><div style="position:absolute;top:8px;left:10px;right:10px;height:3px;background:rgba(127,127,127,.3);border-radius:2px;z-index:2"><div style="height:3px;width:0%" data-w="prog;background:#fff;border-radius:2px;transition:width .2s linear"></div></div><svg style="position:absolute;top:18px;right:12px;z-index:2" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg>
+<svg aria-hidden="true" viewBox="0 0 280 220" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+<rect width="280" height="220" fill="#16202E"/><rect y="70" width="280" height="40" fill="#2A3346"/><rect y="100" width="280" height="30" fill="#5A4458"/><rect y="122" width="280" height="22" fill="#B56A52"/>
+<circle cx="214" cy="52" r="14" fill="#E9E2CF" opacity=".85"/>
+<path d="M0 132 L40 112 L80 126 L130 104 L180 124 L230 108 L280 128 L280 220 L0 220Z" fill="#1A2130"/>
+<rect x="0" y="124" width="280" height="6" fill="#0B0E14"/>
+<path d="M0 130 H280 V220 H0Z M20 220 V170 A22 22 0 0 1 64 170 V220Z M92 220 V170 A22 22 0 0 1 136 170 V220Z M164 220 V170 A22 22 0 0 1 208 170 V220Z M236 220 V170 A22 22 0 0 1 280 170 V220Z" fill="#0B0E14" fill-rule="evenodd"/>
+<rect x="0" y="182" width="280" height="38" fill="#0E1520" opacity=".7"/>
+<g class="train"><rect x="-6" y="104" width="12" height="20" rx="3" fill="#0B0E14"/><rect x="0" y="108" width="54" height="16" rx="2" fill="#0B0E14"/><rect x="58" y="108" width="54" height="16" rx="2" fill="#0B0E14"/><rect x="116" y="108" width="54" height="16" rx="2" fill="#0B0E14"/><rect x="8" y="113" width="7" height="5" fill="#FFD98A"/><rect x="20" y="113" width="7" height="5" fill="#FFD98A"/><rect x="32" y="113" width="7" height="5" fill="#FFD98A"/><rect x="44" y="113" width="7" height="5" fill="#FFD98A"/><rect x="56" y="113" width="7" height="5" fill="#FFD98A"/><rect x="68" y="113" width="7" height="5" fill="#FFD98A"/><rect x="80" y="113" width="7" height="5" fill="#FFD98A"/><rect x="92" y="113" width="7" height="5" fill="#FFD98A"/><rect x="104" y="113" width="7" height="5" fill="#FFD98A"/><rect x="116" y="113" width="7" height="5" fill="#FFD98A"/><rect x="128" y="113" width="7" height="5" fill="#FFD98A"/><rect x="140" y="113" width="7" height="5" fill="#FFD98A"/><rect x="152" y="113" width="7" height="5" fill="#FFD98A"/><rect x="164" y="113" width="7" height="5" fill="#FFD98A"/><circle cx="176" cy="116" r="3" fill="#FFF4C2"/></g>
+</svg>
+<span class="flash" aria-hidden="true" style="position:absolute;inset:0;background:#fff"></span>
+<span class="rn" style="position:absolute;top:-30px;left:8%;width:1px;height:26px;background:rgba(255,255,255,.35);animation-delay:0s;z-index:1"></span><span class="rn" style="position:absolute;top:-30px;left:22%;width:1px;height:26px;background:rgba(255,255,255,.35);animation-delay:0.5s;z-index:1"></span><span class="rn" style="position:absolute;top:-30px;left:37%;width:1px;height:26px;background:rgba(255,255,255,.35);animation-delay:0.2s;z-index:1"></span><span class="rn" style="position:absolute;top:-30px;left:51%;width:1px;height:26px;background:rgba(255,255,255,.35);animation-delay:0.8s;z-index:1"></span><span class="rn" style="position:absolute;top:-30px;left:66%;width:1px;height:26px;background:rgba(255,255,255,.35);animation-delay:0.35s;z-index:1"></span><span class="rn" style="position:absolute;top:-30px;left:79%;width:1px;height:26px;background:rgba(255,255,255,.35);animation-delay:0.65s;z-index:1"></span><span class="rn" style="position:absolute;top:-30px;left:92%;width:1px;height:26px;background:rgba(255,255,255,.35);animation-delay:0.1s;z-index:1"></span>
+<div style="position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:flex-start;font-size:9px;color:rgba(255,255,255,.55);padding:30px 12px"></div>
+<div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;background:rgba(0,0,0,.2)"></div>
+<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;z-index:1;pointer-events:none">
+<span style="font-size:8px;letter-spacing:.3em;color:#9AA4B2">MITTI FILMS PRESENTS</span>
+<span class="serif" style="font-size:34px;line-height:.95">Monsoon<br><em style="color:#FFE27A">Express</em></span>
+<span class="pulse" style="width:36px;height:36px;border-radius:50%;border:1.5px solid #fff;display:flex;align-items:center;justify-content:center;margin-top:6px"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="#fff"><path d="M8 5l12 7-12 7z"/></svg></span>
+</div>
+<span class="ht h1" style="position:absolute;z-index:2;bottom:44px;right:18px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#E5484D"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><span class="ht h2" style="position:absolute;z-index:2;bottom:44px;right:34px"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="#FFE27A"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><span class="ht h3" style="position:absolute;z-index:2;bottom:44px;right:12px"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="#ffffff"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><span class="ht h4" style="position:absolute;z-index:2;bottom:44px;right:28px"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="#E5484D"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><span class="ht h5" style="position:absolute;z-index:2;bottom:44px;right:20px"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" fill="#FFE27A"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+<p style="position:absolute;left:10px;bottom:10px;margin:0;font-size:11px;max-width:230px;color:#fff;background:rgba(17,17,17,.6);padding:4px 8px;border-radius:4px;z-index:2"><span style="font-weight:600">mittifilms</span> Official trailer. In cinemas 14 Feb.</p>
+</div>
+<div style="display:flex;align-items:center;gap:14px;padding:10px 14px 6px;font-size:12px;font-weight:600">
+<span style="display:flex;align-items:center;gap:4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#E5484D"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span data-b="likes"></span></span>
+<span style="display:flex;align-items:center;gap:4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#111" stroke-width="1.6"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><span data-b="comments"></span></span>
+<span style="display:flex;align-items:center;gap:4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round"><path d="M21 4L3 11l7 3 3 7z"/></svg><span data-b="shares"></span></span>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:8px;padding:6px 14px 14px;overflow:hidden">
+
+<div data-cm="0" class="cmt" style="display:flex;gap:8px;align-items:flex-start;transition:opacity .5s ease-out,transform .5s ease-out">
+<span style="width:24px;height:24px;border-radius:50%;flex:none;background:#C9D5FF"></span>
+<div style="font-size:11px;line-height:1.4"><p style="margin:0"><span style="font-weight:600">cinebuff.anika</span> <span style="color:#5E5E5E">· Delhi</span></p><p style="margin:0">The train shot gave me chills. Booking first day, first show.</p></div>
+</div>
+
+<div data-cm="1" class="cmt" style="display:flex;gap:8px;align-items:flex-start;transition:opacity .5s ease-out,transform .5s ease-out">
+<span style="width:24px;height:24px;border-radius:50%;flex:none;background:#FFE27A"></span>
+<div style="font-size:11px;line-height:1.4"><p style="margin:0"><span style="font-weight:600">reelswithrohan</span> <span style="color:#5E5E5E">· Kolkata</span></p><p style="margin:0">Already made a reel with the background score. It is that good.</p></div>
+</div>
+
+<div data-cm="2" class="cmt" style="display:flex;gap:8px;align-items:flex-start;transition:opacity .5s ease-out,transform .5s ease-out">
+<span style="width:24px;height:24px;border-radius:50%;flex:none;background:#F2C6B4"></span>
+<div style="font-size:11px;line-height:1.4"><p style="margin:0"><span style="font-weight:600">filmy.priya</span> <span style="color:#5E5E5E">· Hyderabad</span></p><p style="margin:0">Finally a thriller that looks this fresh. Count me in.</p></div>
+</div>
+
+</div>
+</div>
+</div>
+<div data-scene="2" hidden style="height:100%">
+<div style="display:flex;flex-direction:column;height:100%">
+<div style="display:flex;align-items:center;gap:8px;padding:8px 14px">
+<span style="width:30px;height:30px;border-radius:50%;background:#F08A24;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;flex:none">NS</span>
+<div style="flex:1;line-height:1.2;min-width:0"><p style="margin:0;font-size:12px;font-weight:600">nimbuskin</p><p style="margin:0;font-size:10px;color:#5E5E5E">Sponsored</p></div>
+<span style="font-size:10px;background:#FFE27A;padding:3px 7px;border-radius:3px;white-space:nowrap">First hour · 00:<span data-b="mins"></span></span>
+</div>
+<div style="height:220px;background:#FFF1C9;position:relative;overflow:hidden"><div style="position:absolute;top:8px;left:10px;right:10px;height:3px;background:rgba(127,127,127,.3);border-radius:2px;z-index:2"><div style="height:3px;width:0%" data-w="prog;background:#111;border-radius:2px;transition:width .2s linear"></div></div>
+<span style="position:absolute;top:18px;left:12px;z-index:2;font-size:9px;background:#fff;padding:3px 7px;border-radius:3px;z-index:2">Sponsored</span>
+<svg aria-hidden="true" viewBox="0 0 280 220" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">
+<rect width="280" height="220" fill="#FBE7B5"/>
+<path d="M70 220 V90 A70 70 0 0 1 210 90 V220Z" fill="#F6D88C"/>
+<path d="M40 130 q-18 -30 6 -52 q10 26 -6 52z" fill="#7FA35B"/><path d="M238 120 q22 -24 4 -50 q-14 22 -4 50z" fill="#6C9A4E"/>
+<rect x="80" y="160" width="120" height="44" fill="#F2CE79"/><ellipse cx="140" cy="204" rx="60" ry="10" fill="#E9BE60"/><ellipse cx="140" cy="160" rx="60" ry="11" fill="#FFF3D6"/>
+<g transform="translate(62 150) rotate(-12)"><circle cx="0" cy="0" r="17" fill="#F5C518"/><circle cx="0" cy="0" r="14" fill="#FFE46B"/><line x1="0" y1="0" x2="13.6" y2="0.0" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="9.6" y2="9.6" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="0.0" y2="13.6" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="-9.6" y2="9.6" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="-13.6" y2="0.0" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="-9.6" y2="-9.6" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="0.0" y2="-13.6" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="9.6" y2="-9.6" stroke="#FFF6CC" stroke-width="1.2"/><circle cx="0" cy="0" r="2" fill="#FFF6CC"/></g>
+<g transform="translate(214 158) rotate(18)"><circle cx="0" cy="0" r="14" fill="#F5C518"/><circle cx="0" cy="0" r="11" fill="#FFE46B"/><line x1="0" y1="0" x2="11.2" y2="0.0" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="7.9" y2="7.9" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="0.0" y2="11.2" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="-7.9" y2="7.9" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="-11.2" y2="0.0" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="-7.9" y2="-7.9" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="0.0" y2="-11.2" stroke="#FFF6CC" stroke-width="1.2"/><line x1="0" y1="0" x2="7.9" y2="-7.9" stroke="#FFF6CC" stroke-width="1.2"/><circle cx="0" cy="0" r="2" fill="#FFF6CC"/></g>
+<circle cx="104" cy="166" r="2.2" fill="#fff" opacity=".8"/><circle cx="178" cy="164" r="1.6" fill="#fff" opacity=".8"/><circle cx="168" cy="170" r="1.2" fill="#fff" opacity=".7"/>
+<g class="bob" style="transform-box:fill-box;transform-origin:center">
+<ellipse cx="140" cy="160" rx="26" ry="5" fill="#C99A3E" opacity=".45"/>
+<rect x="133" y="40" width="14" height="26" rx="7" fill="#1A1A1A"/>
+<rect x="128" y="64" width="24" height="12" rx="2" fill="#2A2A2A"/><rect x="128" y="64" width="24" height="3" fill="#555"/>
+<rect x="114" y="76" width="52" height="84" rx="12" fill="#E07B1F"/>
+<rect x="114" y="76" width="52" height="84" rx="12" fill="#F39A3C" opacity=".55"/>
+<rect x="119" y="82" width="6" height="70" rx="3" fill="#fff" opacity=".35"/>
+<rect x="122" y="100" width="36" height="42" rx="3" fill="#FFF6E5"/>
+<text x="140" y="118" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="13" fill="#7A3B0A">Nimbu</text>
+<text x="140" y="128" text-anchor="middle" font-family="Inter, sans-serif" font-size="4.2" letter-spacing=".6" fill="#7A3B0A">VITAMIN C SERUM</text>
+<text x="140" y="136" text-anchor="middle" font-family="Inter, sans-serif" font-size="4" fill="#B0632A">30 ml</text>
+</g>
+</svg>
+<span class="tw" style="position:absolute;top:58px;left:30%;z-index:1"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="#fff"><path d="M12 2l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></svg></span><span class="tw t2" style="position:absolute;top:44px;right:30%;z-index:1"><svg width="10" height="10" viewBox="0 0 24 24" aria-hidden="true" fill="#fff"><path d="M12 2l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></svg></span><span class="tw t3" style="position:absolute;top:96px;right:22%;z-index:1"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" fill="#fff"><path d="M12 2l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></svg></span>
+<div style="position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:flex-end;font-size:9px;color:rgba(17,17,17,.5);padding:20px 12px"></div>
+<p style="position:absolute;left:10px;bottom:40px;margin:0;font-size:11px;max-width:230px;color:#fff;background:rgba(17,17,17,.6);padding:4px 8px;border-radius:4px;z-index:2"><span style="font-weight:600">nimbuskin</span> Glow without the fuss. 20% off this week.</p>
+<div style="position:absolute;left:0;right:0;bottom:0;height:30px;z-index:2;background:#2E5BFF;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:space-between;padding:0 12px">Shop now<span aria-hidden="true">›</span></div>
+</div>
+<div style="display:flex;align-items:center;gap:14px;padding:10px 14px 6px;font-size:12px;font-weight:600">
+<span style="display:flex;align-items:center;gap:4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#E5484D"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span data-b="likes"></span></span>
+<span style="display:flex;align-items:center;gap:4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#111" stroke-width="1.6"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><span data-b="comments"></span></span>
+<span style="display:flex;align-items:center;gap:4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round"><path d="M21 4L3 11l7 3 3 7z"/></svg><span data-b="shares"></span></span>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:8px;padding:6px 14px 14px;overflow:hidden">
+
+<div data-cm="0" class="cmt" style="display:flex;gap:8px;align-items:flex-start;transition:opacity .5s ease-out,transform .5s ease-out">
+<span style="width:24px;height:24px;border-radius:50%;flex:none;background:#F2C6B4"></span>
+<div style="font-size:11px;line-height:1.4"><p style="margin:0"><span style="font-weight:600">glowwithsana</span> <span style="color:#5E5E5E">· Jaipur</span></p><p style="margin:0">Been using it for two weeks. My dull patches are actually fading.</p></div>
+</div>
+
+<div data-cm="1" class="cmt" style="display:flex;gap:8px;align-items:flex-start;transition:opacity .5s ease-out,transform .5s ease-out">
+<span style="width:24px;height:24px;border-radius:50%;flex:none;background:#FFE27A"></span>
+<div style="font-size:11px;line-height:1.4"><p style="margin:0"><span style="font-weight:600">skinbyishita</span> <span style="color:#5E5E5E">· Lucknow</span></p><p style="margin:0">Love that the ingredient list is short and honest.</p></div>
+</div>
+
+<div data-cm="2" class="cmt" style="display:flex;gap:8px;align-items:flex-start;transition:opacity .5s ease-out,transform .5s ease-out">
+<span style="width:24px;height:24px;border-radius:50%;flex:none;background:#C9D5FF"></span>
+<div style="font-size:11px;line-height:1.4"><p style="margin:0"><span style="font-weight:600">dermdiaries.rahul</span> <span style="color:#5E5E5E">· Ahmedabad</span></p><p style="margin:0">Light texture, no sticky feel. Works under sunscreen too.</p></div>
+</div>
+
+</div>
+</div>
+</div>
+<div data-scene="3" hidden style="height:100%">
+<div style="display:flex;flex-direction:column;height:100%">
+<div style="display:flex;align-items:center;gap:8px;padding:8px 14px">
+<span style="width:30px;height:30px;border-radius:50%;background:#2E5BFF;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;flex:none">RM</span>
+<div style="flex:1;line-height:1.2;min-width:0"><p style="margin:0;font-size:12px;font-weight:600">Riya Menon</p><p style="margin:0;font-size:10px;color:#5E5E5E">Founder, Ledgerly · LinkedIn</p></div>
+<span style="font-size:10px;background:#FFE27A;padding:3px 7px;border-radius:3px;white-space:nowrap">First hour · 00:<span data-b="mins"></span></span>
+</div>
+<div style="height:220px;background:#fff;position:relative;overflow:hidden;padding:4px 14px 10px;box-sizing:border-box;display:flex;flex-direction:column;gap:8px">
+<p style="margin:0;font-size:11px;line-height:1.45">Two years ago Ledgerly had 3 customers and a borrowed desk. Today we crossed <span style="font-weight:600">10,000 small businesses.</span> The one habit that got us here: we call five customers every single week.</p>
+<div style="flex:1;position:relative;border-radius:8px;overflow:hidden"><img src="team-photo.jpg" alt="The Ledgerly team celebrating in their office" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%"></div></div>
+<div style="display:flex;align-items:center;gap:14px;padding:10px 14px 6px;font-size:12px;font-weight:600">
+<span style="display:flex;align-items:center;gap:4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="#E5484D"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span data-b="likes"></span></span>
+<span style="display:flex;align-items:center;gap:4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#111" stroke-width="1.6"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><span data-b="comments"></span></span>
+<span style="display:flex;align-items:center;gap:4px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round"><path d="M21 4L3 11l7 3 3 7z"/></svg><span data-b="shares"></span></span>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:8px;padding:6px 14px 14px;overflow:hidden">
+
+<div data-cm="0" class="cmt" style="display:flex;gap:8px;align-items:flex-start;transition:opacity .5s ease-out,transform .5s ease-out">
+<span style="width:24px;height:24px;border-radius:50%;flex:none;background:#C9D5FF"></span>
+<div style="font-size:11px;line-height:1.4"><p style="margin:0"><span style="font-weight:600">Arjun Rao</span> <span style="color:#5E5E5E">· Fintech creator</span></p><p style="margin:0">The weekly customer calls point is underrated. Saving this for my team.</p></div>
+</div>
+
+<div data-cm="1" class="cmt" style="display:flex;gap:8px;align-items:flex-start;transition:opacity .5s ease-out,transform .5s ease-out">
+<span style="width:24px;height:24px;border-radius:50%;flex:none;background:#FFE27A"></span>
+<div style="font-size:11px;line-height:1.4"><p style="margin:0"><span style="font-weight:600">Sneha Kapoor</span> <span style="color:#5E5E5E">· SaaS marketer</span></p><p style="margin:0">Love how honest this is about the early days. Congrats, Riya.</p></div>
+</div>
+
+<div data-cm="2" class="cmt" style="display:flex;gap:8px;align-items:flex-start;transition:opacity .5s ease-out,transform .5s ease-out">
+<span style="width:24px;height:24px;border-radius:50%;flex:none;background:#F2C6B4"></span>
+<div style="font-size:11px;line-height:1.4"><p style="margin:0"><span style="font-weight:600">Vikram Shah</span> <span style="color:#5E5E5E">· Small business coach</span></p><p style="margin:0">Shared this with my clients. Calling five customers a week is doable for anyone.</p></div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div role="group" aria-label="Choose an example" style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px">
+
+<button type="button" data-tab="0" style="min-height:32px;padding:6px 12px;font-family:inherit;font-size:12px;border-radius:99px;cursor:pointer;border:1.5px solid #CFCCC4;background:transparent;color:#111;transition:border-color .2s">Product launch</button>
+
+<button type="button" data-tab="1" style="min-height:32px;padding:6px 12px;font-family:inherit;font-size:12px;border-radius:99px;cursor:pointer;border:1.5px solid #CFCCC4;background:transparent;color:#111;transition:border-color .2s">Movie trailer</button>
+
+<button type="button" data-tab="2" style="min-height:32px;padding:6px 12px;font-family:inherit;font-size:12px;border-radius:99px;cursor:pointer;border:1.5px solid #CFCCC4;background:transparent;color:#111;transition:border-color .2s">Ad campaign</button>
+
+<button type="button" data-tab="3" style="min-height:32px;padding:6px 12px;font-family:inherit;font-size:12px;border-radius:99px;cursor:pointer;border:1.5px solid #CFCCC4;background:transparent;color:#111;transition:border-color .2s">Founder post</button>
+
+</div>
+</div>
+</section>
+
+<style>
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--soft)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-top:28px;padding-bottom:28px}
+.stat b{display:block;font:600 34px/1.1 'Schibsted Grotesk',sans-serif;letter-spacing:-.02em}
+.stat span{font-size:14px;color:var(--mute)}
+.logos{display:flex;flex-wrap:wrap;align-items:center;gap:14px 36px;padding:26px 24px}
+.logo{height:36px;min-width:110px;border:1px dashed #CFCCC4;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#888}
+.wm{font:600 22px/1 'Schibsted Grotesk',Inter,sans-serif;color:#6B6B6B;letter-spacing:-.01em}
+@media (max-width:700px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats" aria-label="The network in numbers">
+<div class="wrap">
+<div class="stat"><b>500+</b><span>Vetted creators</span></div>
+<div class="stat"><b>18+</b><span>Cities across India</span></div>
+<div class="stat"><b>50M+</b><span>Content reach</span></div>
+<div class="stat"><b>48 hrs</b><span>From brief to go-live</span></div>
+</div>
+</section>
+<div class="wrap logos" aria-label="Brands our founders have worked with">
+<span style="font-size:14px;color:var(--mute)">Brands our founders have worked with</span>
+<img src="xoxoday.png" alt="Xoxoday" style="height:28px;width:auto;display:block"><img src="phool.png" alt="Phool" style="height:22px;width:auto;display:block"><img src="adani.png" alt="Adani" style="height:26px;width:auto;display:block"><img src="tring.png" alt="Tring" style="height:24px;width:auto;display:block"></div>
+
+<style>
+.prob{background:var(--ink);color:#fff}
+.prob .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:center;padding-top:104px;padding-bottom:104px}
+.prob p{color:#C9C9C9;font-size:17px;margin-bottom:16px}
+.prob h2{margin-bottom:24px}
+.dead{max-width:440px;width:100%;justify-self:end}
+.dpost{background:#161616;border:1px solid #2A2A2A;border-radius:14px;overflow:hidden}
+.dtimer{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:#FF8A6E;border:1px solid #3A2A26;border-radius:99px;padding:4px 9px;white-space:nowrap}
+.ddot{width:6px;height:6px;border-radius:50%;background:#FF5A36;animation:dblink 1.2s ease-in-out infinite}
+@keyframes dblink{50%{opacity:.2}}
+.dgraph{margin-top:16px;padding:14px 16px;border:1px solid #2A2A2A;border-radius:12px}
+.gup,.gdown{stroke-dasharray:100;stroke-dashoffset:100;animation:gdraw 7s ease-out infinite}.gdown{animation-delay:.2s}
+@keyframes gdraw{0%{stroke-dashoffset:100}55%,100%{stroke-dashoffset:0}}
+.garea{opacity:0;animation:garea 7s ease-out infinite}@keyframes garea{0%,55%{opacity:0}70%,100%{opacity:.14}}
+.gend{opacity:0;animation:gend 7s ease-out infinite}@keyframes gend{0%,55%{opacity:0}65%,100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.gup,.gdown{stroke-dashoffset:0}.garea{opacity:.14}.gend{opacity:1}}
+.dnum{font-weight:700;color:#A8A8A8;font-size:15px;background:rgba(255,255,255,.07);padding:1px 7px;border-radius:6px}
+.dline{stroke-dasharray:340;stroke-dashoffset:340;animation:ddraw 6s ease-out infinite}
+@keyframes ddraw{0%{stroke-dashoffset:340}60%,100%{stroke-dashoffset:0}}
+.dend{opacity:0;animation:dend 6s ease-out infinite}@keyframes dend{0%,55%{opacity:0}62%,100%{opacity:1}}
+@media (max-width:899px){.prob .wrap{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:72px;padding-bottom:72px}.dead{justify-self:stretch;max-width:none}}
+</style>
+<section class="prob">
+<div class="wrap">
+<div>
+<h2>Great content dies quietly every day.</h2>
+<p>You spend weeks on a launch video, a lot of money on an ad, or hours on a founder post. Then it goes live to silence. The algorithm watches the first hour closely, and if nobody engages, it decides nobody cares.</p>
+<p>Big influencers are expensive and often feel like ads. Bots and fake engagement get you flagged. What you actually need is a community of real, credible people who show up at the right moment, engage and say something worth reading.</p>
+<p style="color:#fff;font-size:19px;font-weight:500;margin:0">That's the community we've built, and it grows every single day.</p>
+</div>
+<div class="dead" aria-hidden="true">
+<div class="dpost">
+<div style="display:flex;align-items:center;gap:10px;padding:14px 16px">
+<span style="width:32px;height:32px;border-radius:50%;background:#2A2A2A;flex:none"></span>
+<div style="flex:1;line-height:1.25"><p style="margin:0;color:#E5E5E5;font-size:13px;font-weight:600">yourbrand</p><p style="margin:0;color:#7A7A7A;font-size:12px">Posted just now</p></div>
+<span class="dtimer"><span class="ddot"></span><span data-b="cd"></span> left in the first hour</span>
+</div>
+<div style="height:220px;position:relative;overflow:hidden;background:#1E1E1E"><img src="story-coffee.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85) brightness(.85)"><span style="position:absolute;inset:0;background:rgba(0,0,0,.28)"></span><span style="position:absolute;right:12px;top:12px;font-size:11px;color:#fff;background:rgba(0,0,0,.55);padding:3px 8px;border-radius:4px">9 views</span><span style="position:absolute;left:16px;right:16px;bottom:16px;color:#fff"><span style="display:inline-block;font:600 10px Inter,sans-serif;letter-spacing:.12em;background:#fff;color:#111;padding:3px 7px;border-radius:3px;margin-bottom:8px">NEW LAUNCH</span><span style="display:block;font:700 26px/1.1 'Schibsted Grotesk',Inter,sans-serif;letter-spacing:-.02em;text-shadow:0 1px 12px rgba(0,0,0,.5)">Our new cold brew<br>is finally here.</span></span></div>
+<div style="display:flex;gap:18px;padding:12px 16px 4px;color:#8A8A8A;font-size:14px">
+<span style="display:flex;gap:6px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" stroke="#6B6B6B" stroke-width="1.6" fill="none"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><b class="dnum">4</b></span>
+<span style="display:flex;gap:6px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" stroke="#6B6B6B" stroke-width="1.6" fill="none"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><b class="dnum">1</b></span>
+<span style="display:flex;gap:6px;align-items:center"><svg width="18" height="18" viewBox="0 0 24 24" stroke="#6B6B6B" stroke-width="1.6" fill="none" stroke-linejoin="round"><path d="M21 4L3 11l7 3 3 7z"/></svg><b class="dnum">2</b></span>
+</div>
+<p style="margin:0;padding:6px 16px 16px;color:#6E6E6E;font-size:13px;font-style:italic">View 1 comment</p>
+</div>
+<div class="dgraph">
+<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+<span style="font-size:13px;color:#BDBDBD;font-weight:600">First-hour engagement</span>
+<span style="display:flex;gap:14px;font-size:11px;color:#8A8A8A;flex-wrap:wrap">
+<span style="display:inline-flex;align-items:center;gap:6px"><span style="width:16px;height:2px;background:#FF5A36;border-radius:2px"></span>With our community</span>
+<span style="display:inline-flex;align-items:center;gap:6px"><span style="width:16px;height:2px;background:#777;border-radius:2px"></span>On its own</span>
+</span>
+</div>
+<div style="position:relative;height:130px">
+<svg viewBox="0 0 300 130" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;display:block">
+<line x1="0" y1="35" x2="300" y2="35" stroke="#222" stroke-width="1" vector-effect="non-scaling-stroke"></line>
+<line x1="0" y1="70" x2="300" y2="70" stroke="#222" stroke-width="1" vector-effect="non-scaling-stroke"></line>
+<line x1="0" y1="105" x2="300" y2="105" stroke="#222" stroke-width="1" vector-effect="non-scaling-stroke"></line>
+<line x1="0" y1="128" x2="300" y2="128" stroke="#333" stroke-width="1" vector-effect="non-scaling-stroke"></line>
+<path class="garea" d="M0 116 C60 112 100 88 150 64 S240 20 300 10 L300 120 C260 118 200 112 150 113 S60 115 0 116 Z" fill="#FF5A36"></path>
+<path class="gdown" pathLength="100" d="M0 116 C60 115 100 113 150 113 S260 118 300 122" fill="none" stroke="#777" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+<path class="gup" pathLength="100" d="M0 116 C60 112 100 88 150 64 S240 20 300 10" fill="none" stroke="#FF5A36" stroke-width="2.5" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+</svg>
+<span class="gend" style="position:absolute;left:0;top:0;font-size:11px;font-weight:600;color:#FF8A6E;background:#2A1A16;padding:3px 8px;border-radius:4px;white-space:nowrap">Climbing, reaching new people</span>
+<span class="gend" style="position:absolute;right:0;bottom:26px;font-size:11px;color:#9A9A9A;background:#1C1C1C;padding:3px 8px;border-radius:4px;white-space:nowrap">Stuck at 4 likes</span>
+</div>
+<div style="display:flex;justify-content:space-between;margin-top:8px;font-size:11px;color:#6E6E6E"><span>0 min</span><span>15</span><span>30</span><span>45</span><span>60 min</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.svc .card{padding:24px}.svc .card h3{font-size:19px}.svc .card p{font-size:14px}
+@media (max-width:1100px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{border:1px solid var(--line);border-radius:10px;padding:28px;background:#fff}
+.card h3{font-size:22px;margin:18px 0 10px}
+.card p{color:#444;font-size:15px}
+.ico{width:44px;height:44px;border-radius:10px;background:#EEF1FE;display:flex;align-items:center;justify-content:center}
+@media (max-width:899px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap" style="padding:96px 24px 40px">
+<h2 style="max-width:640px">One network, switched on whenever you need a crowd.</h2>
+<div class="svc">
+<article class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5 M6 11l6-6 6 6 M5 20h14"/></svg></div><h3>Launches that land</h3><p>Product drops, app launches, funding news and store openings. Hundreds of real creators engage in the first hour, so the algorithm pushes your post further.</p></article>
+<article class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H10l-5 4v-4H4z M8 9.5h8 M8 12.5h5"/></svg></div><h3>Ads that people actually talk about</h3><p>Your campaign gets real comments, story shares and creator reactions. The best reactions can run as partnership ads.</p></article>
+<article class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M4 21c1.5-4.5 4.5-6 8-6s6.5 1.5 8 6"/></svg></div><h3>Founder and leader voices</h3><p>LinkedIn and Instagram posts from founders and CXOs get thoughtful engagement from people whose opinions carry weight.</p></article><article class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13 M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0z M20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"></path></svg></div><h3>Music, films, webseries and events</h3><p>New audio, trailers and ticket drops get seeded by creators who make Reels with them, not just like them.</p></article><article class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.6L20 9.3l-4.5 3.9L17 19l-5-3.1L7 19l1.5-5.8L4 9.3l5.8-.7z"></path></svg></div><h3>Image management</h3><p>How people see your brand or your leaders is built post by post. We keep credible voices engaging with your best stories, milestones and announcements, so the conversation around you reflects the work you actually do.</p></article><article class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6z M9 12l2 2 4-4"></path></svg></div><h3>Crisis management</h3><p>When something goes wrong, the criticism usually travels faster than the response. When you put out a clarification, an apology or a fix, our creators help it reach as many people as the original noise did, with their own honest take and never a scripted defence.</p></article><article class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z M16 16l5 5"></path></svg></div><h3>Search and discovery</h3><p>Keyword-rich comments and genuine conversation help your content surface in Instagram search, Google and AI answers.</p></article><article class="card"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6 M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3 M7.5 15h9"></path></svg></div><h3>Creative testing</h3><p>Test hooks and concepts across real creators before you put serious money behind them.</p></article>
+</div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:40px;counter-reset:s}
+.step{border-top:2px solid #E6E4DF;padding-top:18px}
+.step{position:relative}
+.sbar{position:absolute;left:0;top:-2px;height:2px;width:100%;background:#FF5A36}
+@keyframes sf1{0%{width:0}19%{width:100%}96%{width:100%}100%{width:0}}
+@keyframes so1{0%{opacity:.3}4%{opacity:1}96%{opacity:1}100%{opacity:.3}}
+.k1 .sbar{animation:sf1 14s linear infinite}.k1>:not(.sbar){animation:so1 14s ease infinite}
+@keyframes sf2{0%,25%{width:0}44%{width:100%}96%{width:100%}100%{width:0}}
+@keyframes so2{0%,25%{opacity:.3}29%{opacity:1}96%{opacity:1}100%{opacity:.3}}
+.k2 .sbar{animation:sf2 14s linear infinite}.k2>:not(.sbar){animation:so2 14s ease infinite}
+@keyframes sf3{0%,50%{width:0}69%{width:100%}96%{width:100%}100%{width:0}}
+@keyframes so3{0%,50%{opacity:.3}54%{opacity:1}96%{opacity:1}100%{opacity:.3}}
+.k3 .sbar{animation:sf3 14s linear infinite}.k3>:not(.sbar){animation:so3 14s ease infinite}
+@keyframes sf4{0%,75%{width:0}94%{width:100%}96%{width:100%}100%{width:0}}
+@keyframes so4{0%,75%{opacity:.3}79%{opacity:1}96%{opacity:1}100%{opacity:.3}}
+.k4 .sbar{animation:sf4 14s linear infinite}.k4>:not(.sbar){animation:so4 14s ease infinite}
+.step b{display:block;font:600 14px Inter,sans-serif;color:var(--acc);margin-bottom:8px}
+.step h3{font-size:19px;margin-bottom:8px}.step p{font-size:15px;color:#444}
+@media (max-width:899px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="how-it-works" class="wrap" style="padding:72px 24px">
+<h2>From brief to buzz in four steps.</h2>
+<div class="steps">
+<div class="step k1"><span class="sbar" aria-hidden="true"></span><b>Step 1</b><h3>Share your brief</h3><p>Tell us what's going live, when, and who it's for.</p></div>
+<div class="step k2"><span class="sbar" aria-hidden="true"></span><b>Step 2</b><h3>We match the right creators</h3><p>We pick Oversharers whose audience and interests fit your brand, by city, language and niche.</p></div>
+<div class="step k3"><span class="sbar" aria-hidden="true"></span><b>Step 3</b><h3>They show up in the first hour</h3><p>Creators like, comment with their own take, and share to their stories when your post goes live.</p></div>
+<div class="step k4"><span class="sbar" aria-hidden="true"></span><b>Step 4</b><h3>You see the results</h3><p>You get a report covering reach, engagement, story shares and the conversations it started.</p></div>
+</div>
+</section>
+
+<style>
+.case{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.case .wrap{padding-top:88px;padding-bottom:88px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:36px}
+.cbox{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px}
+.kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.kv b{display:block;font:600 30px/1.1 'Schibsted Grotesk',sans-serif}.kv span{font-size:13px;color:var(--mute)}
+.shot{border:1px dashed #CFCCC4;border-radius:10px;min-height:280px;display:flex;align-items:center;justify-content:center;color:#888;font-size:13px;text-align:center;padding:20px;background:#fff}
+.ex{list-style:none;margin:0;padding:0}.ex-s{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}.ex-s:first-child{border-top:0;padding-top:0}
+.ex-s>b{flex:none;width:30px;height:30px;border-radius:50%;background:#EEF1FE;color:var(--acc);font:600 14px Inter,sans-serif;display:flex;align-items:center;justify-content:center}
+.ex-s h3{font-size:18px;margin-bottom:6px}.ex-s p{font-size:15px;color:#444}
+.ex-r{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}.ex-r span{font-weight:600}.ex-r b{font-weight:400;color:var(--mute);text-align:right}
+@media (max-width:899px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work" class="case">
+<div class="wrap">
+<p style="font-size:14px;color:var(--acc);font-weight:600;margin-bottom:10px">Example campaign</p>
+<h2 style="max-width:760px">What a launch campaign looks like.</h2>
+<p style="margin-top:14px;color:#444;max-width:640px">A walkthrough of how we would run the first hour for a skincare launch. This is an illustrative example of our process, not a past client.</p>
+<div class="cgrid">
+<div class="cbox"><ol class="ex"><li class="ex-s"><b>1</b><div><h3>The brief</h3><p>A D2C skincare brand is launching a new vitamin C serum on Instagram at 7pm on a Thursday. They want real conversation in the first hour from women aged 22 to 35 in metro cities.</p></div></li><li class="ex-s"><b>2</b><div><h3>The creator mix</h3><p>We shortlist creators across skincare, beauty and lifestyle in Mumbai, Delhi, Bengaluru and Pune, writing in English and Hinglish. The brand reviews the list and approves it before go-live.</p></div></li><li class="ex-s"><b>3</b><div><h3>The first hour</h3><p>As the post goes live, creators comment with their own take, ask real questions about texture and price, and share it to their stories with a one-line opinion.</p></div></li><li class="ex-s"><b>4</b><div><h3>The report</h3><p>Within 48 hours, the brand gets a report on reach, engagement, story shares and what people actually said, with the questions buyers asked most.</p></div></li></ol></div>
+<div class="cbox">
+<p style="font-size:13px;color:var(--mute);margin-bottom:4px">What the brand receives</p>
+<h3 style="font-size:22px;margin-bottom:16px">The campaign report</h3>
+<div class="ex-r"><span>Reach</span><b>Accounts reached</b></div><div class="ex-r"><span>Engagement</span><b>Likes, comments and saves</b></div><div class="ex-r"><span>Story shares</span><b>Reshares with creator opinions</b></div><div class="ex-r"><span>Comment quality</span><b>How many comments say something real</b></div><div class="ex-r"><span>What people asked</span><b>Top questions and themes</b></div>
+<p style="margin-top:18px;font-size:13px;color:var(--mute)">Every report also includes the full creator list and links to each comment and story.</p>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.cw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
+.ph2{aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:var(--soft);margin-bottom:14px}
+.mq{overflow:hidden;margin-top:36px}
+.mq-t{display:flex;width:max-content;animation:mq 45s linear infinite}.mq:hover .mq-t{animation-play-state:paused}
+.mq-s{display:flex;gap:20px;padding-right:20px}.mq .cr{width:260px;flex:none}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}}
+@media (max-width:899px){.mq .cr{width:210px}}
+.cr{text-align:left}
+.av{aspect-ratio:1;border-radius:50%;background:var(--soft);border:1px dashed #CFCCC4;display:flex;align-items:center;justify-content:center;font-size:12px;color:#888;margin-bottom:10px}
+.cr b{display:block;font:600 18px Schibsted Grotesk,Inter,sans-serif;margin-bottom:2px}.cr span{font-size:13px;color:var(--mute)}
+@media (max-width:899px){.cw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="wrap" style="padding:88px 24px 40px" aria-labelledby="cw-h">
+<h2 id="cw-h">The kind of creators in our network.</h2>
+<p style="margin-top:12px;color:#444;max-width:620px">Vetted Instagram and LinkedIn creators across India with 1K to 100K real followers, spanning finance, food, travel, tech, fitness, lifestyle and more.</p>
+<div class="mq">
+<div class="mq-t">
+<div class="mq-s"><div class="cr"><div class="ph2"><img src="food.jpg" alt="Food creator" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Food</b><span>Restaurants, recipes and food brands</span></div><div class="cr"><div class="ph2"><img src="tech.jpg" alt="Tech creator" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Tech</b><span>Gadgets, apps and startups</span></div><div class="cr"><div class="ph2"><img src="fitness.jpg" alt="Fitness creator" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Fitness</b><span>Gym, running and wellness</span></div><div class="cr"><div class="ph2"><img src="travel.jpg" alt="Travel creator" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Travel</b><span>Stays, trips and experiences</span></div><div class="cr"><div class="ph2"><img src="finance.jpg" alt="Finance creator" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Finance</b><span>Money, investing and careers</span></div><div class="cr"><div class="ph2"><img src="lifestyle.jpg" alt="Lifestyle creator" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Lifestyle</b><span>Fashion, beauty and everyday life</span></div></div>
+<div class="mq-s" aria-hidden="true"><div class="cr"><div class="ph2"><img src="food.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Food</b><span>Restaurants, recipes and food brands</span></div><div class="cr"><div class="ph2"><img src="tech.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Tech</b><span>Gadgets, apps and startups</span></div><div class="cr"><div class="ph2"><img src="fitness.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Fitness</b><span>Gym, running and wellness</span></div><div class="cr"><div class="ph2"><img src="travel.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Travel</b><span>Stays, trips and experiences</span></div><div class="cr"><div class="ph2"><img src="finance.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Finance</b><span>Money, investing and careers</span></div><div class="cr"><div class="ph2"><img src="lifestyle.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div><b>Lifestyle</b><span>Fashion, beauty and everyday life</span></div></div>
+</div>
+</div>
+<p style="margin-top:16px;font-size:13px;color:var(--mute)">Also parenting, gaming, education and more. Photos are representative of each niche.</p>
+</section>
+
+<style>
+.pr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
+.pr div{border-top:1px solid var(--line);padding-top:18px}
+.pr h3{font-size:18px;margin-bottom:8px}.pr p{font-size:15px;color:#444}
+@media (max-width:899px){.pr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.pr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap" style="padding:72px 24px">
+<h2>We overshare. We don't fake it.</h2>
+<div class="pr">
+<div><h3>Real people only</h3><p>Every Oversharer is a vetted creator with a real audience of 1K to 100K followers. No bots, no fake accounts, no bought followers.</p></div>
+<div><h3>Opinions, not emojis</h3><p>Our creators add a real take in their own words. A comment that says something beats fifty that say nothing.</p></div>
+<div><h3>They only back what they like</h3><p>Creators choose the campaigns they join. If they wouldn't recommend it to a friend, they skip it.</p></div>
+<div><h3>Always disclosed</h3><p>Paid collaborations are clearly marked, in line with ASCI's influencer guidelines.</p></div>
+</div>
+</section>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.pane{border-radius:12px;padding:40px}
+.pane h2{margin-bottom:16px}
+.pane ul{list-style:none;padding:0;margin:22px 0 28px}
+.pane li{display:flex;gap:12px;padding:10px 0;border-top:1px solid rgba(0,0,0,.08);font-size:15px}
+.pane li svg{flex:none;margin-top:3px}
+@media (max-width:899px){.split{grid-template-columns:minmax(0,1fr)}.pane{padding:28px}}
+</style>
+<section class="wrap split" style="padding:24px 24px 72px">
+<div id="brands" class="pane" style="background:#EEF1FE">
+<p style="font-size:14px;color:var(--accd);font-weight:600;margin-bottom:10px">For brands</p>
+<h2>Your launch, backed by creators who mean it.</h2>
+<p style="color:#333">Big influencers cost lakhs for a single post, and audiences can tell when it's an ad. The Overshare Company gives you hundreds of trusted creators instead, each speaking to a small, loyal audience that actually listens. Together, they give your content the reach of a celebrity and the credibility of a friend's recommendation.</p>
+<ul>
+<li><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>Hundreds of real creators engaging in the first hours, when the algorithm decides your post's fate</li>
+<li><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>Creators matched to your audience by city, language and niche</li>
+<li><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>Comments with genuine opinions that make other people stop and read</li>
+<li><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>A clear report on reach, engagement and conversation after every campaign</li>
+<li><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#2445E6" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>Campaigns live within 48 hours of your brief</li>
+</ul>
+<a class="btn b1" href="#" data-form="brand">Amplify my campaign</a>
+<p style="font-size:13px;color:#444;margin-top:16px">For D2C brands, startups, apps, agencies, music labels, film and OTT teams, and founders.</p>
+</div>
+<div id="creators" class="pane" style="background:#FFF6D6">
+<p style="font-size:14px;color:#7A5B00;font-weight:600;margin-bottom:10px">For creators</p>
+<h2>Become an Oversharer.</h2>
+<p style="color:#333">You've built an audience that trusts you. Join a community of creators who get paid to back brands they genuinely like, discover launches before anyone else, and grow alongside each other.</p>
+<div style="background:#fff;border-radius:10px;padding:20px;margin:22px 0">
+<p style="font-size:13px;color:var(--mute)">What a creator with 5K followers can earn</p>
+<p style="font:600 34px/1.2 'Schibsted Grotesk',sans-serif">₹7,500 a month</p>
+<p style="font-size:14px;color:#444;margin-top:6px">10 campaigns a month, each asking for a genuine comment and a story share, at ₹750 per campaign. Example only. Actual earnings depend on the campaigns you join.</p>
+</div>
+<ul style="margin-top:0">
+<li><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#111" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>Paid campaigns from brands that fit your niche</li>
+<li><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#111" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>Early access to new products, apps and launches</li>
+<li><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="#111" stroke-width="2"><polyline points="4,10.5 8.5,15 16,5.5"/></svg>Freedom to say yes only to what you actually like</li>
+</ul>
+<a class="btn b1" href="#" data-form="creator">Apply to join</a>
+<p style="font-size:13px;color:#444;margin-top:16px">Creators with 1K to 100K real followers on Instagram or LinkedIn and a reputation for being decent online.</p>
+</div>
+</section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px}
+.plan{border:1px solid var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.plan .p{font:600 30px/1.1 'Schibsted Grotesk',sans-serif}
+.plan ul{margin:6px 0 16px;padding-left:18px;font-size:15px;color:#444}
+.plan .btn{margin-top:auto}
+@media (max-width:899px){.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pricing" class="wrap" style="padding:72px 24px;border-top:1px solid var(--line)">
+<h2>Simple pricing that scales with you.</h2>
+<p style="margin-top:12px;color:#444;max-width:640px">Each campaign is priced by the number of creators and what they do, from a genuine comment and story share to a full Reel.</p>
+<div class="plans">
+<div class="plan"><h3>Pilot</h3><p class="p">From ₹49K</p><p style="color:#444;font-size:15px">Try us on one launch, ad or post.</p><ul><li>Up to 25 creators</li><li>Comments and story shares</li><li>Full campaign report</li></ul><a class="btn b2" href="#" data-form="brand">Start a pilot</a></div>
+<div class="plan" style="border-color:var(--pop);position:relative"><span style="position:absolute;top:-12px;left:28px;background:var(--pop);color:#fff;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px">Recommended</span><h3>Campaign</h3><p class="p">Custom quote</p><p style="color:#444;font-size:15px">For launches that need a real crowd.</p><ul><li>Creators matched by city, language and niche</li><li>Approve the creator list before go-live</li><li>Live within 48 hours</li></ul><a class="btn b1" href="#" data-form="brand">Get a quote</a></div>
+<div class="plan"><h3>Monthly</h3><p class="p">Custom plan</p><p style="color:#444;font-size:15px">For brands that launch often.</p><ul><li>Lower cost per campaign</li><li>A steady creator bench for your brand</li><li>Monthly reporting</li></ul><a class="btn b2" href="#" data-form="brand">Talk to us</a></div>
+</div>
+</section>
+
+<style>
+.team{background:var(--soft);border-top:1px solid var(--line)}
+.tgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start;padding-top:88px;padding-bottom:88px}
+.fp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.fp .ph{aspect-ratio:4/5;border-radius:10px;border:1px dashed #CFCCC4;background:#fff;display:flex;align-items:center;justify-content:center;color:#888;font-size:13px;margin-bottom:12px}
+@media (max-width:899px){.tgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px;padding:88px 24px}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font:600 17px 'Schibsted Grotesk',sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';color:var(--pop);font:400 24px Inter,sans-serif;transition:transform .2s}details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 18px;color:#444;max-width:640px}
+@media (max-width:899px){.faq{grid-template-columns:minmax(0,1fr);gap:20px;padding:60px 24px}}
+</style>
+<section id="faq" class="wrap faq">
+<h2>Questions, answered.</h2>
+<div>
+<details><summary>Is this an engagement pod?</summary><p>No. Pods trade likes blindly. Our creators choose the campaigns they join, write their own comments, and disclose paid work. That's why their engagement reads as real, because it is.</p></details>
+<details><summary>Who are your creators?</summary><p>Vetted Instagram and LinkedIn creators across India with 1K to 100K real followers, spanning finance, food, travel, tech, fitness, lifestyle and more.</p></details>
+<details><summary>Which platforms do you cover?</summary><p>Instagram and LinkedIn today.</p></details>
+<details><summary>How quickly can you activate a campaign?</summary><p>48 hours from brief to go-live.</p></details>
+<details><summary>Can I choose the creators?</summary><p>We shortlist creators who fit your brief, and you can approve the list before the campaign goes live.</p></details>
+<details><summary>How do you price campaigns?</summary><p>Each campaign is priced by the number of creators and what they do, from a genuine comment and story share to a full Reel. Brands that launch often can move to a monthly plan with a lower cost per campaign. Share your brief and we'll send you a quote.</p></details>
+<details><summary>What results can I expect?</summary><p>Every campaign ends with a report on reach, engagement, story shares and comment quality. We don't promise virality, but we make sure your content gets the strong start it deserves.</p></details>
+</div>
+</section>
+
+<style>
+.cta{background:var(--ink);color:#fff;text-align:center;padding:104px 24px}
+.cta-mid{padding:96px 0}
+@media (max-width:899px){.cta{padding:72px 24px}.cta-mid{padding:64px 0}}
+.cta{position:relative;overflow:hidden}
+.crows{margin:0 -24px;overflow:hidden}
+.crow{display:flex;width:max-content;animation:mq 55s linear infinite}.crow.rv{animation:mqr 60s linear infinite}
+@keyframes mqr{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.cset{display:flex;gap:12px;padding-right:12px}
+.pill{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;border:1px solid #262626;background:transparent;color:#8F8F8F;border-radius:14px 14px 14px 4px;padding:10px 18px 10px 12px;font-size:15px;pointer-events:none;user-select:none}
+.pd{width:22px;height:22px;border-radius:50%;flex:none}
+.cta h2{font-size:clamp(34px,5vw,56px);margin-bottom:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;padding-top:40px;padding-bottom:40px;font-size:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+</style>
+<section class="cta">
+<div class="crows" aria-hidden="true"><div class="crow"><div class="cset"><span class="pill"><span class="pd" style="background:#FFE27A"></span>Okay, this is actually good.</span><span class="pill"><span class="pd" style="background:#C9D5FF"></span>Saving this for later.</span><span class="pill"><span class="pd" style="background:#FF5A36"></span>Sharing to my story.</span><span class="pill"><span class="pd" style="background:#F2C6B4"></span>Finally someone made this.</span><span class="pill"><span class="pd" style="background:#BFE3D0"></span>Need this in my life.</span><span class="pill"><span class="pd" style="background:#FFE27A"></span>The details are so thoughtful.</span></div><div class="cset"><span class="pill"><span class="pd" style="background:#FFE27A"></span>Okay, this is actually good.</span><span class="pill"><span class="pd" style="background:#C9D5FF"></span>Saving this for later.</span><span class="pill"><span class="pd" style="background:#FF5A36"></span>Sharing to my story.</span><span class="pill"><span class="pd" style="background:#F2C6B4"></span>Finally someone made this.</span><span class="pill"><span class="pd" style="background:#BFE3D0"></span>Need this in my life.</span><span class="pill"><span class="pd" style="background:#FFE27A"></span>The details are so thoughtful.</span></div></div></div>
+<div class="cta-mid"><h2>Ready to be overshared<span style="color:var(--pop)">?</span></h2>
+<p style="color:#C9C9C9;font-size:18px;margin-bottom:32px">Tell us what's going live next. We'll bring the crowd.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<a class="btn" href="#" data-form="brand" style="background:#fff;color:#111">Amplify my campaign</a>
+<a class="btn" href="#" data-form="creator" style="border:1px solid #555;color:#fff">I'm a creator, let me in</a>
+</div></div>
+<div class="crows" aria-hidden="true"><div class="crow rv"><div class="cset"><span class="pill"><span class="pd" style="background:#C9D5FF"></span>Didn't expect this. Ordering one.</span><span class="pill"><span class="pd" style="background:#F2C6B4"></span>Tagging my sister right now.</span><span class="pill"><span class="pd" style="background:#FF5A36"></span>This deserves way more views.</span><span class="pill"><span class="pd" style="background:#BFE3D0"></span>Bookmarked for the weekend.</span><span class="pill"><span class="pd" style="background:#FFE27A"></span>Honest take: worth it.</span><span class="pill"><span class="pd" style="background:#C9D5FF"></span>Can't stop thinking about this.</span></div><div class="cset"><span class="pill"><span class="pd" style="background:#C9D5FF"></span>Didn't expect this. Ordering one.</span><span class="pill"><span class="pd" style="background:#F2C6B4"></span>Tagging my sister right now.</span><span class="pill"><span class="pd" style="background:#FF5A36"></span>This deserves way more views.</span><span class="pill"><span class="pd" style="background:#BFE3D0"></span>Bookmarked for the weekend.</span><span class="pill"><span class="pd" style="background:#FFE27A"></span>Honest take: worth it.</span><span class="pill"><span class="pd" style="background:#C9D5FF"></span>Can't stop thinking about this.</span></div></div></div>
+</section>
+<footer>
+<div class="wrap">
+<div><span style="display:inline-flex;flex-direction:column;align-items:center;gap:2px;margin-bottom:10px"><span style="font:600 9px Inter,sans-serif;letter-spacing:.3em">THE</span><span style="font:400 32px/1 'Instrument Serif',Georgia,serif;border-top:1.5px solid #0E0E0E;border-bottom:1.5px solid #0E0E0E;padding:2px 10px">Overshare<span style="color:#FF5A36">.</span></span><span style="font:600 9px Inter,sans-serif;letter-spacing:.3em">COMPANY</span></span><p style="color:var(--mute);font-size:13px">Good content, shared generously.</p></div>
+<nav aria-label="Footer"><a href="#brands">For brands</a><a href="#creators">For creators</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="mailto:hello@theovershare.company">hello@theovershare.company</a><a href="#" data-form="privacy">Privacy policy</a><a href="#" data-form="terms">Terms</a></nav>
+</div>
+<div class="wrap" style="padding-bottom:32px;font-size:12px;color:var(--mute)">© 2026 The Overshare Company. Paid collaborations are disclosed in line with ASCI guidelines.</div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+{
+const names=["Product launch","Movie trailer","Ad campaign","Founder post"];
+const targets=[[1240,186,312],[4800,642,1900],[2300,214,540],[860,132,74]];
+const still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+let scene=0,t=still?32:0;
+const $$=s=>document.querySelectorAll(s);
+const fmt=n=>n>=1000?(n/1000).toFixed(1)+'K':String(n);
+function render(){
+  const p=Math.min(t/32,1),e=1-Math.pow(1-p,2),tg=targets[scene];
+  const story=scene===0;
+  $$('[data-scene]').forEach(el=>{const on=+el.dataset.scene===scene&&(!el.dataset.phase||(el.dataset.phase==='story')===story);el.hidden=!on;});
+  const vals={likes:fmt(Math.round(e*tg[0])),comments:String(Math.round(e*tg[1])),shares:fmt(Math.round(e*tg[2])),mins:String(Math.round(p*59)).padStart(2,'0'),sceneName:names[scene],cd:(()=>{const r=3599-Math.floor(Date.now()/200)%3600;return String(Math.floor(r/60)).padStart(2,'0')+':'+String(r%60).padStart(2,'0');})()};
+  $$('[data-b]').forEach(el=>{el.textContent=vals[el.dataset.b];});
+  const prog=Math.round(Math.min(t/44,1)*100),sp=Math.round(Math.min(t/44,1)*100);
+  $$('[data-w="prog"]').forEach(el=>el.style.width=prog+'%');
+  $$('[data-w="story"]').forEach(el=>el.style.width=sp+'%');
+  $$('[data-scene="'+scene+'"] [data-cm]').forEach(el=>el.classList.toggle('on',t>=5+(+el.dataset.cm)*6));
+  $$('[data-tab]').forEach(el=>{const on=+el.dataset.tab===scene;el.style.borderColor=on?'#FF5A36':'#CFCCC4';el.style.fontWeight=on?'600':'400';el.setAttribute('aria-pressed',+el.dataset.tab===scene);});
+}
+document.addEventListener('click',ev=>{
+  const tab=ev.target.closest('[data-tab]');
+  if(tab){scene=+tab.dataset.tab;t=still?32:0;render();return;}
+  const act=ev.target.closest('[data-act]');
+  if(act){const open=act.dataset.act==='toggle'?!document.body.classList.contains('menu-open'):false;
+    document.body.classList.toggle('menu-open',open);$$('.menu-w,.menu-x').forEach(el=>el.hidden=!open);const bg=document.querySelector('.burger');if(bg)bg.setAttribute('aria-expanded',open);}
+  const f=ev.target.closest('[data-form]');
+  if(f){ev.preventDefault();const msg={brand:'The brand brief form will open here.',creator:'The creator application form will open here.',privacy:'The privacy policy page is coming soon.',terms:'The terms page is coming soon.'}[f.dataset.form];
+    const el=document.getElementById('toast');el.textContent=msg;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200);}
+});
+render();
+if(!still) setInterval(()=>{t++;if(t>=45){t=0;scene=(scene+1)%4;}render();},200);
+}
+</script>
+</body>
+</html>
