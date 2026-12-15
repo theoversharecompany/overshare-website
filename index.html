@@ -367,7 +367,7 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
 .prob h2{margin-bottom:24px}
 .dead{max-width:440px;width:100%;justify-self:end}
 .dpost{background:#161616;border:1px solid #2A2A2A;border-radius:14px;overflow:hidden}
-.dtimer{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:#FF8A6E;border:1px solid #3A2A26;border-radius:99px;padding:4px 9px;white-space:nowrap}
+.dtimer{font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;gap:6px;font-size:11px;color:#FF8A6E;border:1px solid #3A2A26;border-radius:99px;padding:4px 9px;white-space:nowrap}
 .ddot{width:6px;height:6px;border-radius:50%;background:#FF5A36;animation:dblink 1.2s ease-in-out infinite}
 @keyframes dblink{50%{opacity:.2}}
 .dgraph{margin-top:16px;padding:14px 16px;border:1px solid #2A2A2A;border-radius:12px}
@@ -692,7 +692,7 @@ function render(){
   const p=Math.min(t/32,1),e=1-Math.pow(1-p,2),tg=targets[scene];
   const story=scene===0;
   $$('[data-scene]').forEach(el=>{const on=+el.dataset.scene===scene&&(!el.dataset.phase||(el.dataset.phase==='story')===story);el.hidden=!on;});
-  const vals={likes:fmt(Math.round(e*tg[0])),comments:String(Math.round(e*tg[1])),shares:fmt(Math.round(e*tg[2])),mins:String(Math.round(p*59)).padStart(2,'0'),sceneName:names[scene],cd:(()=>{const r=3599-Math.floor(Date.now()/200)%3600;return String(Math.floor(r/60)).padStart(2,'0')+':'+String(r%60).padStart(2,'0');})()};
+  const vals={likes:fmt(Math.round(e*tg[0])),comments:String(Math.round(e*tg[1])),shares:fmt(Math.round(e*tg[2])),mins:String(Math.round(p*59)).padStart(2,'0'),sceneName:names[scene],cd:(()=>{const r=3599-Math.floor(Date.now()/1000)%3600;return String(Math.floor(r/60)).padStart(2,'0')+':'+String(r%60).padStart(2,'0');})()};
   $$('[data-b]').forEach(el=>{el.textContent=vals[el.dataset.b];});
   const prog=Math.round(Math.min(t/44,1)*100),sp=Math.round(Math.min(t/44,1)*100);
   $$('[data-w="prog"]').forEach(el=>el.style.width=prog+'%');
