@@ -371,11 +371,10 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
 .ddot{width:6px;height:6px;border-radius:50%;background:#FF5A36;animation:dblink 1.2s ease-in-out infinite}
 @keyframes dblink{50%{opacity:.2}}
 .dgraph{margin-top:16px;padding:14px 16px;border:1px solid #2A2A2A;border-radius:12px}
-.gup,.gdown{stroke-dasharray:100;stroke-dashoffset:100;animation:gdraw 7s ease-out infinite}.gdown{animation-delay:.2s}
-@keyframes gdraw{0%{stroke-dashoffset:100}55%,100%{stroke-dashoffset:0}}
+.gclip{transform-box:fill-box;transform-origin:0 0;animation:gclip 7s ease-out infinite}@keyframes gclip{0%{transform:scaleX(0)}55%,100%{transform:scaleX(1)}}
 .garea{opacity:0;animation:garea 7s ease-out infinite}@keyframes garea{0%,55%{opacity:0}70%,100%{opacity:.14}}
 .gend{opacity:0;animation:gend 7s ease-out infinite}@keyframes gend{0%,55%{opacity:0}65%,100%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.gup,.gdown{stroke-dashoffset:0}.garea{opacity:.14}.gend{opacity:1}}
+@media (prefers-reduced-motion:reduce){.gclip{animation:none;transform:none}.garea{opacity:.14}.gend{opacity:1}}
 .dnum{font-weight:700;color:#A8A8A8;font-size:15px;background:rgba(255,255,255,.07);padding:1px 7px;border-radius:6px}
 .dline{stroke-dasharray:340;stroke-dashoffset:340;animation:ddraw 6s ease-out infinite}
 @keyframes ddraw{0%{stroke-dashoffset:340}60%,100%{stroke-dashoffset:0}}
@@ -409,21 +408,21 @@ header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid 
 <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px">
 <span style="font-size:13px;color:#BDBDBD;font-weight:600">First-hour engagement</span>
 <span style="display:flex;gap:14px;font-size:11px;color:#8A8A8A;flex-wrap:wrap">
-<span style="display:inline-flex;align-items:center;gap:6px"><span style="width:16px;height:2px;background:#FF5A36;border-radius:2px"></span>With our community</span>
+<span style="display:inline-flex;align-items:center;gap:6px"><span style="width:16px;height:2px;background:#4D7CFF;border-radius:2px"></span>With our community</span>
 <span style="display:inline-flex;align-items:center;gap:6px"><span style="width:16px;height:2px;background:#777;border-radius:2px"></span>On its own</span>
 </span>
 </div>
 <div style="position:relative;height:130px">
-<svg viewBox="0 0 300 130" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;display:block">
+<svg viewBox="0 0 300 130" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;display:block"><defs><clipPath id="gclipp"><rect class="gclip" x="0" y="0" width="300" height="130"></rect></clipPath></defs>
 <line x1="0" y1="35" x2="300" y2="35" stroke="#222" stroke-width="1" vector-effect="non-scaling-stroke"></line>
 <line x1="0" y1="70" x2="300" y2="70" stroke="#222" stroke-width="1" vector-effect="non-scaling-stroke"></line>
 <line x1="0" y1="105" x2="300" y2="105" stroke="#222" stroke-width="1" vector-effect="non-scaling-stroke"></line>
 <line x1="0" y1="128" x2="300" y2="128" stroke="#333" stroke-width="1" vector-effect="non-scaling-stroke"></line>
-<path class="garea" d="M0 116 C60 112 100 88 150 64 S240 20 300 10 L300 120 C260 118 200 112 150 113 S60 115 0 116 Z" fill="#FF5A36"></path>
-<path class="gdown" pathLength="100" d="M0 116 C60 115 100 113 150 113 S260 118 300 122" fill="none" stroke="#777" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
-<path class="gup" pathLength="100" d="M0 116 C60 112 100 88 150 64 S240 20 300 10" fill="none" stroke="#FF5A36" stroke-width="2.5" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+<path class="garea" d="M0 116 C60 112 100 88 150 64 S240 20 300 10 L300 120 C260 118 200 112 150 113 S60 115 0 116 Z" fill="#4D7CFF"></path>
+<path class="gdown" clip-path="url(#gclipp)" d="M0 116 C60 115 100 113 150 113 S260 118 300 122" fill="none" stroke="#777" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+<path class="gup" clip-path="url(#gclipp)" d="M0 116 C60 112 100 88 150 64 S240 20 300 10" fill="none" stroke="#4D7CFF" stroke-width="2.5" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
 </svg>
-<span class="gend" style="position:absolute;left:0;top:0;font-size:11px;font-weight:600;color:#FF8A6E;background:#2A1A16;padding:3px 8px;border-radius:4px;white-space:nowrap">Climbing, reaching new people</span>
+<span class="gend" style="position:absolute;left:0;top:0;font-size:11px;font-weight:600;color:#A9BDFF;background:#16203D;padding:3px 8px;border-radius:4px;white-space:nowrap">Climbing, reaching new people</span>
 <span class="gend" style="position:absolute;right:0;bottom:26px;font-size:11px;color:#9A9A9A;background:#1C1C1C;padding:3px 8px;border-radius:4px;white-space:nowrap">Stuck at 4 likes</span>
 </div>
 <div style="display:flex;justify-content:space-between;margin-top:8px;font-size:11px;color:#6E6E6E"><span>0 min</span><span>15</span><span>30</span><span>45</span><span>60 min</span></div>
